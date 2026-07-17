@@ -25,13 +25,13 @@ assets:
   - {seq: 5, filename: KR3ed073_005-jc.yaml, hash: 'sha256:4419d10fd3b6d35d7f5cb92946c9e39379f614113cd49db220eb8f9652a442db'}
   - {seq: 6, filename: KR3ed073_006-jc.yaml, hash: 'sha256:29b81deec831296b53d4f2c88f0cac445aca2efcda55490d1b3cdb224585360a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed073_000-jc.markers.yaml, hash: 'sha256:c98ec0792b810cb7a1238c82bada324b7d3cbf446d5fe681ca33e497f1432775'}
+  - {seq: 0, role: markers, filename: assets/KR3ed073_000-jc.markers.yaml, hash: 'sha256:5f5819eee024a7f7c9a1f9d24781d5330d33ac3e8601655454d2aee5ea1da21a'}
   - {seq: 1, role: markers, filename: assets/KR3ed073_001-jc.markers.yaml, hash: 'sha256:7cf82124a5244ee1909a5753057c0aeb360fac7fe0a47f15d18aad8ef6289af9'}
-  - {seq: 2, role: markers, filename: assets/KR3ed073_002-jc.markers.yaml, hash: 'sha256:5d34061d72b7c5e2800bed109312c76aa6339081384ef13a31ff9098e18948a5'}
-  - {seq: 3, role: markers, filename: assets/KR3ed073_003-jc.markers.yaml, hash: 'sha256:fa2c2633544fb8b7e88962397395a60edc7ee6a7dcc395ab2f9e28ffc6d91924'}
-  - {seq: 4, role: markers, filename: assets/KR3ed073_004-jc.markers.yaml, hash: 'sha256:6ffae55510f3e00919ea721ad0008bb397af3a7695c35d00b0988fd9fcfbc239'}
-  - {seq: 5, role: markers, filename: assets/KR3ed073_005-jc.markers.yaml, hash: 'sha256:aea566f61425aff846a48c54cf52889da9764e8324c9db0874d252a67e9590b2'}
-  - {seq: 6, role: markers, filename: assets/KR3ed073_006-jc.markers.yaml, hash: 'sha256:89c65ec4ad3d60fa22f3321cb7042866389e42643b156bb6fcb35ae56b6e6bd0'}
+  - {seq: 2, role: markers, filename: assets/KR3ed073_002-jc.markers.yaml, hash: 'sha256:d9a7eae531c49d4a48a81b3f9a6ebcd0ae2bc78ede948adb848a071b5b2a3baa'}
+  - {seq: 3, role: markers, filename: assets/KR3ed073_003-jc.markers.yaml, hash: 'sha256:0bd9e8e4433d81b42704354e5d048a93b987f9eaf0c08c4aaa68d4d048c50bba'}
+  - {seq: 4, role: markers, filename: assets/KR3ed073_004-jc.markers.yaml, hash: 'sha256:b445416d86fff70a295eeda6048868c3d241f1cbdf7fa68e20f01c94a8cef4b1'}
+  - {seq: 5, role: markers, filename: assets/KR3ed073_005-jc.markers.yaml, hash: 'sha256:7bbfeca26b9e3703a43208b7531833de3056ebae38678de7e1368f974cf6425f'}
+  - {seq: 6, role: markers, filename: assets/KR3ed073_006-jc.markers.yaml, hash: 'sha256:0f9a8a419e59a11600dfe16c940635b1228e91293d37a0e2cd1b20c7a2866f58'}
 table_of_contents:
 - ref:
     seq: 0
@@ -4493,4 +4493,4 @@ table_of_contents:
   label: 保嬰八法
   type: section
   level: 3
-hash: sha256:cf6c3b01c3e2be3f5c06fad906c250aab2e45836ed8f14dee885b007f68c2050
+hash: sha256:2f34c77997d7909f14bcdc728acf702949945cfc76236f15b77f3dbc16d4ed37
