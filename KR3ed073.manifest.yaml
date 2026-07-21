@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed073_000.yaml, hash: 'sha256:0edd41029639538d21b5ab141995ad9e49f49bdaab3d1e521c89ca43580d7622'}
+  - {seq: 0, filename: KR3ed073_000.yaml, hash: 'sha256:c0843174a6f7914139d54163c119fcaf7d2280899e14c1d6de5d90b6fa0399ea'}
   - {seq: 1, filename: KR3ed073_001.yaml, hash: 'sha256:ee2229d1250a688b28551da6bd0dd57fcb46121ddfc96962367191af161e4d02'}
   - {seq: 2, filename: KR3ed073_002.yaml, hash: 'sha256:7f1da6b19cf3880fb77a9aff2012b1aa5f30b8758c29768ca2ebaec6d27d938b'}
   - {seq: 3, filename: KR3ed073_003.yaml, hash: 'sha256:aa7183768a671150666b5c482b33265a9e536864a6cf18ea0442a34fcc4add4e'}
@@ -25,7 +25,7 @@ assets:
   - {seq: 5, filename: KR3ed073_005.yaml, hash: 'sha256:dca00cb7cc3e54ec3068c37cf62848773a3371380c6f03e21a02bc5b71fa11a7'}
   - {seq: 6, filename: KR3ed073_006.yaml, hash: 'sha256:dafb95b55dbc81fbe29bb508b4a864a29b6a38671dd2ced6bf5ed949cf5b325a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed073_000.markers.yaml, hash: 'sha256:4630c515f961d5d628e9afdb831e52c1f04f0e512f85e3876413e5e1d0a4f212'}
+  - {seq: 0, role: markers, filename: assets/KR3ed073_000.markers.yaml, hash: 'sha256:ef39fd59f3132972bf85f859fa728dc897b36199a192adaacdedd9de9a00a742'}
   - {seq: 1, role: markers, filename: assets/KR3ed073_001.markers.yaml, hash: 'sha256:e478a584090a46b19a464b6e132eeaeacfc35e3c3ed736bd9da8c146d66131ef'}
   - {seq: 2, role: markers, filename: assets/KR3ed073_002.markers.yaml, hash: 'sha256:4ccbe0135d5607154a1619479aa7886c220d346c7d484fa7fc11d1771bc5cce1'}
   - {seq: 3, role: markers, filename: assets/KR3ed073_003.markers.yaml, hash: 'sha256:aea3ef8289fc20d65955fef4ed1fc86e3b05071e3ecefa3c04eb4ce7c3a379d5'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ed073_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 586
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ed073_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 586
     - 1136
   label: 自序
@@ -4493,7 +4493,7 @@ table_of_contents:
   label: 保嬰八法
   type: section
   level: 3
-hash: sha256:c65336ef5e3d0b07a5872743d4ce99d59fbaa90436c5f1b87f753b4450d41b0b
+hash: sha256:3dbbf89441f6ac2c03978814874f55d49eade901e45864d2df5a6eade09101be
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

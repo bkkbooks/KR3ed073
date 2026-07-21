@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ed073_000-jc.yaml, hash: 'sha256:1ea311fe9dafbbad0efd373ef513f6b802fb9b65fc7ec5011dc545047f541ba4'}
+  - {seq: 0, filename: KR3ed073_000-jc.yaml, hash: 'sha256:1d9cd43dd963207ff94bdce2661d64690100a6a3c9d3fa52ed2bb78637573b09'}
   - {seq: 1, filename: KR3ed073_001-jc.yaml, hash: 'sha256:07943c039a20be75556088f5de1bb8898b0967247a5096cbaa4b7eaf362c86fc'}
   - {seq: 2, filename: KR3ed073_002-jc.yaml, hash: 'sha256:700dce3d61b79b226e9aef732d90d523ab87cce78daa7a2028511c509be72cb1'}
   - {seq: 3, filename: KR3ed073_003-jc.yaml, hash: 'sha256:0d43a191ec5baca5249d2cfce78880e5a5ecb300990c5bf7ef6fa4a9d2b6eac7'}
@@ -25,7 +25,7 @@ assets:
   - {seq: 5, filename: KR3ed073_005-jc.yaml, hash: 'sha256:4419d10fd3b6d35d7f5cb92946c9e39379f614113cd49db220eb8f9652a442db'}
   - {seq: 6, filename: KR3ed073_006-jc.yaml, hash: 'sha256:29b81deec831296b53d4f2c88f0cac445aca2efcda55490d1b3cdb224585360a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed073_000-jc.markers.yaml, hash: 'sha256:5f5819eee024a7f7c9a1f9d24781d5330d33ac3e8601655454d2aee5ea1da21a'}
+  - {seq: 0, role: markers, filename: assets/KR3ed073_000-jc.markers.yaml, hash: 'sha256:ed37ba40ebdfcc6972feef0dbf96a06e11deecedc4b36fe286501228be5bbe7d'}
   - {seq: 1, role: markers, filename: assets/KR3ed073_001-jc.markers.yaml, hash: 'sha256:7cf82124a5244ee1909a5753057c0aeb360fac7fe0a47f15d18aad8ef6289af9'}
   - {seq: 2, role: markers, filename: assets/KR3ed073_002-jc.markers.yaml, hash: 'sha256:d9a7eae531c49d4a48a81b3f9a6ebcd0ae2bc78ede948adb848a071b5b2a3baa'}
   - {seq: 3, role: markers, filename: assets/KR3ed073_003-jc.markers.yaml, hash: 'sha256:0bd9e8e4433d81b42704354e5d048a93b987f9eaf0c08c4aaa68d4d048c50bba'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ed073_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 586
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ed073_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 586
     - 1136
   label: 自序
@@ -4493,4 +4493,4 @@ table_of_contents:
   label: 保嬰八法
   type: section
   level: 3
-hash: sha256:2f34c77997d7909f14bcdc728acf702949945cfc76236f15b77f3dbc16d4ed37
+hash: sha256:93a32ffb55f92965f7509d56ca20603b96e9d3f4b4f6012bf7c822ed3653fd56
